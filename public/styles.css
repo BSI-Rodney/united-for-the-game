@@ -497,6 +497,26 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .story-more { margin-top: 28px; font-family: var(--body); font-weight: 400; text-transform: none; font-size: 1rem !important; line-height: 1.5 !important; letter-spacing: 0 !important; }
 .story-more a { color: var(--gold-light); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 
+/* Partners (partners.html) ---------------------------------------- */
+.foot-col a[aria-current="page"] { color: var(--gold-light); }
+.ledger.partners .who { font-size: clamp(1.7rem, 3.2vw, 2.6rem); }
+.partner-logo {
+  display: flex; align-items: center; justify-content: flex-start;
+  height: 84px; margin-bottom: 18px;
+}
+.partner-logo img { height: 100%; width: auto; max-width: 260px; object-fit: contain; object-position: left center; }
+.partner-logo:not(.partner-logo--text) { height: 96px; }
+.partner-logo img:hover { opacity: 0.85; }
+.partner-logo--text {
+  width: 84px; justify-content: center;
+  border: 1px solid var(--line); border-radius: 2px;
+  font-family: var(--display); font-weight: 900; font-size: 2rem; letter-spacing: 0.04em;
+  color: var(--gold); text-decoration: none;
+}
+.partner-logo--text:hover { background: var(--gold); color: var(--black); }
+.ledger.partners .src a { text-decoration: none; }
+.ledger.partners .src a:hover { text-decoration: underline; }
+
 /* Section backgrounds ------------------------------------------------
    Each image sits under a black gradient so the type keeps its contrast.
    The gradient always resolves to solid black at the section edges so
@@ -505,11 +525,17 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   background:
     linear-gradient(to bottom, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.55) 45%, rgba(0,0,0,0.85) 80%, #000 100%),
     url("img/hero.jpg") center 70% / cover no-repeat;
+  background:
+    linear-gradient(to bottom, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.55) 45%, rgba(0,0,0,0.85) 80%, #000 100%),
+    image-set(url("img/hero.webp") type("image/webp"), url("img/hero.jpg") type("image/jpeg")) center 70% / cover no-repeat;
 }
 .mission {
   background:
     linear-gradient(to right, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.78) 55%, rgba(0,0,0,0.92) 100%),
     url("img/turf.jpg") center / cover no-repeat;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.78) 55%, rgba(0,0,0,0.92) 100%),
+    image-set(url("img/turf.webp") type("image/webp"), url("img/turf.jpg") type("image/jpeg")) center / cover no-repeat;
 }
 .clubs {
   position: relative;
@@ -523,23 +549,35 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   background:
     linear-gradient(to bottom, rgba(20,18,16,0.55) 0%, rgba(20,18,16,0.88) 60%, var(--coal) 100%),
     url("img/skyline.jpg") center 35% / cover no-repeat;
+  background:
+    linear-gradient(to bottom, rgba(20,18,16,0.55) 0%, rgba(20,18,16,0.88) 60%, var(--coal) 100%),
+    image-set(url("img/skyline.webp") type("image/webp"), url("img/skyline.jpg") type("image/jpeg")) center 35% / cover no-repeat;
   filter: blur(1.5px);
 }
 .story {
   background:
     linear-gradient(to right, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.6) 60%, rgba(0,0,0,0.85) 100%),
     url("img/stands.jpg") center / cover no-repeat;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.6) 60%, rgba(0,0,0,0.85) 100%),
+    image-set(url("img/stands.webp") type("image/webp"), url("img/stands.jpg") type("image/jpeg")) center / cover no-repeat;
 }
 .register {
   background:
     linear-gradient(to bottom, #000 0%, rgba(0,0,0,0.68) 35%, rgba(0,0,0,0.6) 70%, #000 100%),
     url("img/tunnel.jpg") center / cover no-repeat;
+  background:
+    linear-gradient(to bottom, #000 0%, rgba(0,0,0,0.68) 35%, rgba(0,0,0,0.6) 70%, #000 100%),
+    image-set(url("img/tunnel.webp") type("image/webp"), url("img/tunnel.jpg") type("image/jpeg")) center / cover no-repeat;
 }
 .results-hero {
   padding-bottom: clamp(40px, 6vh, 72px);
   background:
     linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.6) 50%, #000 100%),
     url("img/stands.jpg") center 30% / cover no-repeat;
+  background:
+    linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.6) 50%, #000 100%),
+    image-set(url("img/stands.webp") type("image/webp"), url("img/stands.jpg") type("image/jpeg")) center 30% / cover no-repeat;
 }
 
 /* Register: two forms side by side ---------------------------------- */
@@ -615,5 +653,91 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   background:
     linear-gradient(to right, rgba(20,18,16,0.96) 0%, rgba(20,18,16,0.82) 50%, rgba(20,18,16,0.55) 100%),
     url("img/girls.jpg") 0% 62% / 150% auto no-repeat;
+  background:
+    linear-gradient(to right, rgba(20,18,16,0.96) 0%, rgba(20,18,16,0.82) 50%, rgba(20,18,16,0.55) 100%),
+    image-set(url("img/girls.webp") type("image/webp"), url("img/girls.jpg") type("image/jpeg")) 0% 62% / 150% auto no-repeat;
 }
 @media (max-width: 760px) { .new { background-size: cover; background-position: 60% 60%; } }
+
+/* Smaller background files on narrower screens */
+@media (max-width: 800px) {
+  .hero {
+    background:
+      linear-gradient(to bottom, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.55) 45%, rgba(0,0,0,0.85) 80%, #000 100%),
+      image-set(url("img/hero-800.webp") type("image/webp"), url("img/hero.jpg") type("image/jpeg")) center 70% / cover no-repeat;
+  }
+  .mission {
+    background:
+      linear-gradient(to right, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.78) 55%, rgba(0,0,0,0.92) 100%),
+      image-set(url("img/turf-800.webp") type("image/webp"), url("img/turf.jpg") type("image/jpeg")) center / cover no-repeat;
+  }
+  .clubs::before {
+    background:
+      linear-gradient(to bottom, rgba(20,18,16,0.55) 0%, rgba(20,18,16,0.88) 60%, var(--coal) 100%),
+      image-set(url("img/skyline-800.webp") type("image/webp"), url("img/skyline.jpg") type("image/jpeg")) center 35% / cover no-repeat;
+  }
+  .story {
+    background:
+      linear-gradient(to right, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.6) 60%, rgba(0,0,0,0.85) 100%),
+      image-set(url("img/stands-800.webp") type("image/webp"), url("img/stands.jpg") type("image/jpeg")) center / cover no-repeat;
+  }
+  .register {
+    background:
+      linear-gradient(to bottom, #000 0%, rgba(0,0,0,0.68) 35%, rgba(0,0,0,0.6) 70%, #000 100%),
+      image-set(url("img/tunnel-800.webp") type("image/webp"), url("img/tunnel.jpg") type("image/jpeg")) center / cover no-repeat;
+  }
+  .results-hero {
+    background:
+      linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.6) 50%, #000 100%),
+      image-set(url("img/stands-800.webp") type("image/webp"), url("img/stands.jpg") type("image/jpeg")) center 30% / cover no-repeat;
+  }
+  .new {
+    background:
+      linear-gradient(to right, rgba(20,18,16,0.96) 0%, rgba(20,18,16,0.82) 50%, rgba(20,18,16,0.55) 100%),
+      image-set(url("img/girls-800.webp") type("image/webp"), url("img/girls.jpg") type("image/jpeg")) 60% 60% / cover no-repeat;
+  }
+}
+@media (min-width: 801px) and (max-width: 1200px) {
+  .hero {
+    background:
+      linear-gradient(to bottom, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.55) 45%, rgba(0,0,0,0.85) 80%, #000 100%),
+      image-set(url("img/hero-1200.webp") type("image/webp"), url("img/hero.jpg") type("image/jpeg")) center 70% / cover no-repeat;
+  }
+  .mission {
+    background:
+      linear-gradient(to right, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.78) 55%, rgba(0,0,0,0.92) 100%),
+      image-set(url("img/turf-1200.webp") type("image/webp"), url("img/turf.jpg") type("image/jpeg")) center / cover no-repeat;
+  }
+  .clubs::before {
+    background:
+      linear-gradient(to bottom, rgba(20,18,16,0.55) 0%, rgba(20,18,16,0.88) 60%, var(--coal) 100%),
+      image-set(url("img/skyline-1200.webp") type("image/webp"), url("img/skyline.jpg") type("image/jpeg")) center 35% / cover no-repeat;
+  }
+  .story {
+    background:
+      linear-gradient(to right, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.6) 60%, rgba(0,0,0,0.85) 100%),
+      image-set(url("img/stands-1200.webp") type("image/webp"), url("img/stands.jpg") type("image/jpeg")) center / cover no-repeat;
+  }
+  .register {
+    background:
+      linear-gradient(to bottom, #000 0%, rgba(0,0,0,0.68) 35%, rgba(0,0,0,0.6) 70%, #000 100%),
+      image-set(url("img/tunnel-1200.webp") type("image/webp"), url("img/tunnel.jpg") type("image/jpeg")) center / cover no-repeat;
+  }
+  .results-hero {
+    background:
+      linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.6) 50%, #000 100%),
+      image-set(url("img/stands-1200.webp") type("image/webp"), url("img/stands.jpg") type("image/jpeg")) center 30% / cover no-repeat;
+  }
+  .new {
+    background:
+      linear-gradient(to right, rgba(20,18,16,0.96) 0%, rgba(20,18,16,0.82) 50%, rgba(20,18,16,0.55) 100%),
+      image-set(url("img/girls-1200.webp") type("image/webp"), url("img/girls.jpg") type("image/jpeg")) 0% 62% / 150% auto no-repeat;
+  }
+}
+
+/* 404 ---------------------------------------------------------------- */
+.notfound {
+  padding: clamp(72px, 14vh, 140px) var(--gutter);
+  max-width: 46rem;
+}
+.notfound p { margin: 18px 0 26px; font-size: 1.1rem; }

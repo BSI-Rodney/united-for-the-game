@@ -1,0 +1,10 @@
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+https://united-for-the-game.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.united-for-the-game.pages.dev/*
+  X-Robots-Tag: noindex

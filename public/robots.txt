@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://united-for-the-game.com/sitemap.xml

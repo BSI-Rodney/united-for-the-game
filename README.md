@@ -3,14 +3,19 @@
 Site for United For The Game, a free youth soccer showcase in Las Vegas
 where selected players compete in front of MLS and Liga MX academy scouts.
 
-- Live: https://www.united-for-the-game.com (Cloudflare Pages, also at https://united-for-the-game.pages.dev)
+- Live: https://united-for-the-game.com (Cloudflare Pages, also at https://united-for-the-game.pages.dev)
 - Instagram: https://www.instagram.com/united_for_the_game/
 
 ## Files
 
-- `public/index.html` - the page
+- `public/index.html` - home
+- `public/success.html` - Where they went
+- `public/partners.html` - Partners
 - `public/styles.css` - styles
 - `public/script.js` - English/Spanish toggle
+- `public/robots.txt`, `public/sitemap.xml`, `public/404.html` - crawl and not-found files
+- `public/_headers` - security headers and pages.dev noindex
+- `functions/_middleware.js` - www to apex 301, boys/girls form 301, pages.dev noindex
 
 ## Preview locally
 
