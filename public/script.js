@@ -26,7 +26,7 @@ const es = {
   "facts.costV": "Gratis para jugar",
 
   "mission.h": "No es un torneo.<br>No es un campamento.",
-  "mission.p1": "United For The Game es una plataforma creada para darle al talento una oportunidad real de ser visto. Recibimos más de 1,000 registros para esta edición. Alrededor de 250 jugadores serán seleccionados para jugar frente a los visores.",
+  "mission.p1": "United For The Game es una plataforma creada para darle al talento una oportunidad real de ser visto. Recibimos más de 1,000 registros para esta edición, y los jugadores seleccionados se están anunciando equipo por equipo en Instagram. Alrededor de 250 entrarán a la cancha frente a los visores.",
   "mission.p2": "No puedes comprar tu lugar en la final. No puedes comprar el interés de un visor. Nosotros creamos el escenario. Los jugadores se ganan la oportunidad.",
   "mission.motto": "Una oportunidad no se vende.",
 
@@ -35,7 +35,7 @@ const es = {
   "s1.h": "Regístrate",
   "s1.p": "Jugadores de cualquier club, ciudad o estado llenan el formulario de registro. Niños y niñas se registran en formularios separados. No cuesta registrarse ni jugar.",
   "s2.h": "Selección",
-  "s2.p": "De más de 1,000 registros, se seleccionan aproximadamente 250 jugadores y se agrupan por año de nacimiento.",
+  "s2.p": "De más de 1,000 registros, se seleccionan aproximadamente 250 jugadores y se forman equipos por año de nacimiento. Los seleccionados reciben una invitación por correo, y cada equipo se anuncia en Instagram.",
   "s3.h": "Día de showcase",
   "s3.d": "3 de noviembre",
   "s3.p": "Cada jugador seleccionado juega dos partidos de 30 minutos, uno en la mañana y otro en la tarde, con visores de academias de la MLS y la Liga MX observando desde la banda.",
@@ -73,8 +73,11 @@ const es = {
   "cost.motto": "Una oportunidad no se compra.",
 
   "clubs.h": "Quién observa",
-  "clubs.sub": "Academias y organizaciones confirmadas para la edición de noviembre de 2026. Se anuncian más en Instagram conforme confirman.",
-  "org.fmf": "Federación Mexicana de Fútbol, niñas 2012–2014",
+  "clubs.sub": "Academias, federaciones y universidades confirmadas para la edición de noviembre de 2026. Se anuncian más en Instagram conforme confirman.",
+  "org.fmf": "Federación Mexicana de Fútbol, niños y niñas 2012–2014",
+  "org.gt": "Federación de Guatemala",
+  "org.gtd": "Federación nacional",
+  "org.ltcc": "Camino universitario",
   "org.hijar": "Representación de jugadores",
   "org.intercups": "Becas en Europa",
 
@@ -88,13 +91,13 @@ const es = {
 
   "faq.h": "Preguntas",
   "q1.q": "¿United For The Game es real?",
-  "q1.a": "Sí. Esta es la tercera edición. Diez academias de la MLS y la Liga MX han confirmado para noviembre de 2026, y jugadores de ediciones pasadas han llegado a planteles de academias. Todo lo que anunciamos se publica en Instagram.",
+  "q1.a": "Sí. Esta es la tercera edición. Las academias de la MLS y la Liga MX, federaciones y universidades de la lista de arriba han confirmado para noviembre de 2026, y jugadores de ediciones pasadas han llegado a planteles de academias. Todo lo que anunciamos, incluido cada equipo seleccionado, se publica en Instagram.",
   "q2.q": "¿Cuánto cuesta?",
   "q2.a": "Nada por registrarte, nada por ser evaluado, nada por jugar. Si eres seleccionado, compras el kit oficial de $60: dos playeras conmemorativas que usas en tus partidos y te quedas. Esa compra confirma tu lugar, y es el único costo.",
   "q3.q": "¿Quién puede registrarse?",
   "q3.a": "Niños nacidos entre 2006 y 2016, y niñas nacidas en 2012, 2013 o 2014. Cualquier club, ciudad o estado. No necesitas estar en un equipo específico para aplicar. Niños y niñas usan formularios de registro separados.",
   "q4.q": "¿Registrarme significa que ya estoy dentro?",
-  "q4.a": "Todavía no. Registrarte pone tu nombre frente a los organizadores, que revisan a cada jugador y eligen aproximadamente 250 de más de 1,000. Si eres seleccionado, nos comunicaremos contigo directamente.",
+  "q4.a": "No por sí solo. Los organizadores revisan a cada jugador y eligen aproximadamente 250 de más de 1,000. Los seleccionados reciben una invitación por correo, y cada equipo se anuncia en Instagram. Si no has recibido noticias nuestras, todavía no has sido seleccionado.",
   "q5.q": "¿Me van a fichar si juego bien?",
   "q5.a": "No lo prometemos, y nadie honesto puede hacerlo. Cada club hace su propia evaluación y toma su propia decisión. Lo que obtienes son dos partidos, y posiblemente una final, frente a personas cuyo trabajo es encontrar jugadores.",
 
@@ -110,6 +113,7 @@ const es = {
   "foot.site": "Sitio",
   "foot.cost": "Costo y kit",
   "foot.follow": "Síguenos",
+  "foot.partnersLink": "Aliados",
   "foot.legal": "United For The Game es un showcase independiente y no está afiliado a la MLS ni a la Liga MX. Los nombres de los clubes se refieren a representantes de academias que asisten."
 };
 
